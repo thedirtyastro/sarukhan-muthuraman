@@ -37,6 +37,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    site: "@thedirtyastro",
+    creator: "@thedirtyastro",
     title: "Sarukhan — Frontend Engineer",
     description:
       "Frontend Engineer in Bangalore building Web3 platforms, FinTech products, and polished interfaces.",

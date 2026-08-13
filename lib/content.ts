@@ -14,10 +14,10 @@ export const site = {
 };
 
 export const socials = [
-  { label: "GitHub", href: "https://github.com/" }, // Add your handle
-  { label: "LinkedIn", href: "https://linkedin.com/in/" },
-  { label: "X", href: "https://x.com/" },
-  { label: "Instagram", href: "https://instagram.com/" },
+  { label: "GitHub", href: "https://github.com/thedirtyastro" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/sarukhan-muthuraman/" },
+  { label: "X", href: "https://x.com/thedirtyastro" },
+  { label: "Instagram", href: "https://www.instagram.com/thedirtyastro" },
 ];
 
 export const hello = {

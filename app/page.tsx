@@ -1,6 +1,7 @@
 import HeroCarousel from "@/components/HeroCarousel";
 import SocialLinks from "@/components/SocialLinks";
 import Reveal from "@/components/Reveal";
+import VisitorCount from "@/components/VisitorCount";
 import { hello } from "@/lib/content";
 
 export default function HelloPage() {
@@ -34,8 +35,9 @@ export default function HelloPage() {
             </p>
           </Reveal>
 
-          <Reveal delay={0.36} className="mt-12">
+          <Reveal delay={0.36} className="mt-12 flex items-center justify-between">
             <SocialLinks />
+            <VisitorCount />
           </Reveal>
         </div>
       </div>
