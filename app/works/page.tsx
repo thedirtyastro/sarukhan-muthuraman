@@ -4,7 +4,14 @@ import WorkGallery from "@/components/WorkGallery";
 import { works } from "@/lib/content";
 
 export const metadata = {
-  title: "Works — Sarukhan",
+  title: "Works",
+  description:
+    "A selection of projects by Sarukhan — Web3 platforms, FinTech systems, and product interfaces built with Next.js, React, and Solana.",
+  openGraph: {
+    title: "Works — Sarukhan",
+    description:
+      "A selection of projects by Sarukhan — Web3 platforms, FinTech systems, and product interfaces.",
+  },
 };
 
 export default function WorksPage() {

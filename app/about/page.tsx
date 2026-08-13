@@ -6,7 +6,14 @@ import InlineIcon from "@/components/InlineIcon";
 import { about, site } from "@/lib/content";
 
 export const metadata = {
-  title: "About — Sarukhan",
+  title: "About",
+  description:
+    "A little about Sarukhan — a curious Frontend Engineer from Bangalore who builds things, takes photos, and notices tiny details.",
+  openGraph: {
+    title: "About — Sarukhan",
+    description:
+      "A little about Sarukhan — a curious Frontend Engineer from Bangalore who builds things, takes photos, and notices tiny details.",
+  },
 };
 
 export default function AboutPage() {

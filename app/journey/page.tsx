@@ -4,7 +4,14 @@ import JourneyTimeline from "@/components/JourneyTimeline";
 import { journey } from "@/lib/content";
 
 export const metadata = {
-  title: "Journey — Sarukhan",
+  title: "Journey",
+  description:
+    "Sarukhan's career path — from a B.Tech in IT to building Web3 products at Xyra Labs, through ZOHO and Rocket Finance.",
+  openGraph: {
+    title: "Journey — Sarukhan",
+    description:
+      "Sarukhan's career path — from a B.Tech in IT to building Web3 products at Xyra Labs.",
+  },
 };
 
 export default function JourneyPage() {
