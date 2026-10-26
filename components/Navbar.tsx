@@ -6,7 +6,6 @@ import { useEffect, useState } from "react";
 
 const routes = [
   { href: "/", label: "Hello" },
-  { href: "/works", label: "Works" },
   { href: "/journey", label: "Journey" },
   { href: "/about", label: "About" },
 ];

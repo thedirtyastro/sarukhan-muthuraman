@@ -4,13 +4,11 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 
-const washes = ["#EFDCC9", "#DEDAE9", "#E4CBC8", "#D4E8D4", "#D4DCE8"];
-
-// Replace undefineds with real image paths once you have them e.g. "/photo1.jpg"
-const slides: (string | undefined)[] = [
-  undefined,
-  undefined,
-  undefined,
+const slides: string[] = [
+  "/20260523_175226.jpg",
+  "/IMG-20260315-WA0235(1).jpg",
+  "/IMG-20260404-WA0013.jpg",
+  "/Picsart_25-12-08_22-34-23-030.jpg",
 ];
 
 const INTERVAL = 3500;
@@ -45,16 +43,7 @@ export default function HeroCarousel({ className = "" }: { className?: string })
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="absolute inset-0"
         >
-          {slides[index] ? (
-            <Image src={slides[index]!} alt={`Slide ${index + 1}`} fill className="object-cover" />
-          ) : (
-            <div
-              className="h-full w-full"
-              style={{
-                background: `linear-gradient(155deg, ${washes[index % washes.length]}90, #f8f7f4)`,
-              }}
-            />
-          )}
+          <Image src={slides[index]} alt={`Slide ${index + 1}`} fill className="object-cover" />
         </motion.div>
       </AnimatePresence>
 
