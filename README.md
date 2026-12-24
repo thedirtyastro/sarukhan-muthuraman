@@ -5,6 +5,8 @@ A quiet, editorial portfolio built with Next.js 14 (App Router), TypeScript, Tai
 ## Run it
 
 ```bash
+git clone https://github.com/thedirtyastro/sarukhan-muthuraman.git
+cd sarukhan-muthuraman
 npm install
 npm run dev
 ```
@@ -13,15 +15,18 @@ Then open `http://localhost:3000`.
 
 `npm run build` produces a production build. Note: the first build needs internet access once, to fetch the Manrope font files from Google Fonts (`next/font/google` does this automatically at build time and self-hosts the result — completely normal for any Next.js project, nothing to configure).
 
-## Before this goes live — things to personalize
+## Editing content
 
-Everything below lives in **`lib/content.ts`** — one file, no hunting through components.
+All the text is in **`lib/content.ts`**: contact details, social links, projects, journey and about text. Photos are in `public/`.
 
-1. **Portrait & workspace images** — `app/page.tsx` and `app/about/page.tsx` currently render soft placeholder washes (via `ImageFrame`) instead of photos, since I don't have your images. Drop real files into `/public` and pass `src="/your-file.jpg"` into the two `<ImageFrame />` calls.
-2. **Email + social links** — `site.email` and the `socials` array in `lib/content.ts` are placeholders. Swap in your real GitHub/LinkedIn/X/Instagram URLs and email.
-3. **Journey timeline** — `journey.milestones` has your years and role titles marked "Add year" / "Add role · company" as placeholders. I know from our past conversations that your roles include ZOHO, Rocket Finance, and Tradala Trade Solutions / Xyra Labs — I didn't hardcode them because I don't know the correct chronological order or exact dates, and didn't want to guess wrong on your own timeline. Slot them in in the right order.
-4. **Works — third project** — the first two slots (Kalakruthi Costumes, ReviewFlow AI) are filled in from what you've shared with me. The third is an open placeholder for whatever you want to show next.
-5. **About → Experience** — "Add years of experience" is a placeholder; put in a real number or drop the row.
+## Visitor count
+
+The live visitor count uses Upstash Redis. Create a `.env.local` file with your own values, and don't commit it:
+
+| Variable | Used for |
+| --- | --- |
+| `UPSTASH_REDIS_REST_URL` | Database address |
+| `UPSTASH_REDIS_REST_TOKEN` | Database access token |
 
 ## Structure
 
